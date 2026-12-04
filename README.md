@@ -1,0 +1,1 @@
+Rooted in the Hebrew word Nacham (נָחַם — "to console and bring relief"), Nacham provides a safe, structured space for two people to walk side-by-side in faith. Whether you are mentoring or being mentored, Nacham helps you stay connected through intentional 1-on-1 check-ins, honest conversation prompts, and shared prayer tracking.
